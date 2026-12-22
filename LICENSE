@@ -1,0 +1,54 @@
+Proprietary License - All Rights Reserved
+
+Copyright (c) 2020-2026 EXCLUSIVE MOVIES LTD. All rights reserved.
+
+1. Ownership
+This repository and its contents, including all source code, models, weights,
+documentation and assets created by EXCLUSIVE MOVIES LTD, are the proprietary
+and confidential property of EXCLUSIVE MOVIES LTD (Egypt, 2020; United Kingdom,
+2025). All original code within this repository is proprietary. This license
+claims no ownership of any third-party component or third-party model weights;
+those are identified in clause 2.
+
+2. Third-party components
+Third-party components referenced by the documentation remain under their own
+licenses. Nothing from those projects is vendored here; they are fetched at
+provisioning. As at the date of this license they are:
+  - PyTorch, BSD-3-Clause;
+  - Redis, at the version pinned in the deployment (BSD-3-Clause up to 7.2.x;
+    RSALv2 or SSPLv1 from 7.4.x to 7.8.x; RSALv2, SSPLv1 or AGPLv3 from 8);
+  - Neo4j Community Edition, GPL v3;
+  - facebook/m2m100_418M model weights, MIT;
+  - microsoft/Phi-3-mini-128k-instruct model weights, MIT;
+  - Habibi-TTS, CC BY-NC-SA 4.0.
+
+3. Prohibited uses
+No part of this repository may be copied, reproduced, modified, merged,
+published, distributed, sublicensed, sold, or used in any form or by any means,
+in whole or in part, without the prior written permission of EXCLUSIVE MOVIES
+LTD.
+
+4. No implied license
+Access to this repository does not grant any license, express or implied, by
+estoppel or otherwise, to any intellectual property rights. All rights not
+expressly granted are reserved.
+
+5. Permission requests
+Requests for permission under clause 3 must be made in writing to EXCLUSIVE
+MOVIES LTD at info@exclusivemoviess.com.
+
+6. Governing law and jurisdiction
+This license and any dispute arising out of or in connection with it are
+governed by the laws of the Arab Republic of Egypt, and the courts of Cairo
+have exclusive jurisdiction.
+
+7. Disclaimer of warranty
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
+
+8. Limitation of liability
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT SHALL EXCLUSIVE
+MOVIES LTD BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN
+ACTION OF CONTRACT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE
+SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
